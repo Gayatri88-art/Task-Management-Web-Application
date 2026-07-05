@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="app">
+    <h1>Task Manager</h1>
+
+    <form id="task-form" class="task-form" novalidate>
+      <input
+        type="text"
+        id="task-input"
+        placeholder="Add a new task..."
+        maxlength="100"
+        autocomplete="off"
+      >
+      <button type="submit">Add</button>
+    </form>
+    <p id="form-error" class="form-error"></p>
+
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="active">Active</button>
+      <button class="filter-btn" data-filter="completed">Completed</button>
+    </div>
+
+    <ul id="task-list" class="task-list"></ul>
+
+    <p id="empty-state" class="empty-state">No tasks yet.</p>
+
+    <div class="footer">
+      <span id="task-count">0 tasks</span>
+      <button id="clear-completed" type="button">Clear completed</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
